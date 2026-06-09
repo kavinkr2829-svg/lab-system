@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/lab-system-allocation/static/css/main.cb1b6aa1.css",
+    "main.js": "/lab-system-allocation/static/js/main.2a548857.js",
+    "index.html": "/lab-system-allocation/index.html",
+    "main.cb1b6aa1.css.map": "/lab-system-allocation/static/css/main.cb1b6aa1.css.map",
+    "main.2a548857.js.map": "/lab-system-allocation/static/js/main.2a548857.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cb1b6aa1.css",
+    "static/js/main.2a548857.js"
+  ]
+}
