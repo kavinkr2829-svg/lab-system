@@ -59,7 +59,7 @@ function Sidebar() {
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={process.env.PUBLIC_URL}>
       <Toaster position="top-right" toastOptions={{
         style: { background: '#111827', border: '1px solid #1e2d50', color: '#e2e8f0', fontFamily: 'Syne, sans-serif', fontSize: '13px' }
       }} />
