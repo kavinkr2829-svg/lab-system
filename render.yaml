@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: lab-system
+    runtime: node
+    plan: free
+    buildCommand: cd frontend && npm install && PUBLIC_URL=/ CI=false npm run build && cd ../backend && npm install
+    startCommand: node backend/server.js
+    envVars:
+      - key: MONGO_URI
+        sync: false
+      - key: APP_PASSWORD
+        sync: false
