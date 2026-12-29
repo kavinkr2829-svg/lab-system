@@ -8,5 +8,3 @@ services:
     envVars:
       - key: MONGO_URI
         sync: false
-      - key: APP_PASSWORD
-        sync: false
